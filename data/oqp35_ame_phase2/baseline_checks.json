@@ -1,0 +1,593 @@
+{
+  "baselines": [
+    {
+      "A": [
+        [
+          8,
+          6,
+          17,
+          20,
+          15,
+          20,
+          17,
+          6,
+          8
+        ],
+        [
+          4,
+          12,
+          3,
+          4,
+          13,
+          17,
+          1,
+          2,
+          18
+        ],
+        [
+          18,
+          10,
+          18,
+          16,
+          22,
+          15,
+          4,
+          20,
+          16
+        ],
+        [
+          16,
+          23,
+          17,
+          9,
+          5,
+          8,
+          4,
+          22,
+          15
+        ],
+        [
+          15,
+          8,
+          3,
+          7,
+          6,
+          8,
+          18,
+          24,
+          5
+        ],
+        [
+          5,
+          24,
+          18,
+          8,
+          6,
+          7,
+          3,
+          8,
+          15
+        ],
+        [
+          15,
+          22,
+          4,
+          8,
+          5,
+          9,
+          17,
+          23,
+          16
+        ],
+        [
+          16,
+          20,
+          4,
+          15,
+          22,
+          16,
+          18,
+          10,
+          18
+        ],
+        [
+          18,
+          2,
+          1,
+          17,
+          13,
+          4,
+          3,
+          12,
+          4
+        ]
+      ],
+      "certification": {
+        "c1": {
+          "e": 2,
+          "engine": "c1_phase2_direct_poly_topdown",
+          "field_order": 25,
+          "hermitian_self_dual": true,
+          "k": 9,
+          "minor_failures": 0,
+          "minors_checked": 48620,
+          "minors_expected": 48620,
+          "n": 18,
+          "p": 5,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "q": 5,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "c2": {
+          "e": 2,
+          "engine": "c2_phase2_logexp_subminors_bottomup",
+          "field_order": 25,
+          "k": 9,
+          "left_right_unitary": true,
+          "n": 18,
+          "p": 5,
+          "prim_generator": 5,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "projected_party0_self_orthogonal": true,
+          "q": 5,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 48619,
+          "subminors_expected": 48619
+        },
+        "matrix_sha256": "76ee64cd7d073fa670cdc30780b98020a4f7c225de38523b90f6de8aa4f50615",
+        "python": {
+          "code_d_if_mds": 10,
+          "code_k": 9,
+          "code_n": 18,
+          "python_left_right_unitary": true,
+          "python_symplectic_commuting_2k_generators": true,
+          "symplectic_basis_omega": 5
+        }
+      },
+      "classification": "parameter_reproduction",
+      "construction_metadata": {
+        "anti_invariant_sqrt17": 7,
+        "construction": "Paley-bordered EQR_18 unnormalized projector E = H + sqrt(17)*I_18 (E^2 = 2*sqrt(17)*E; normalized projector is E/(2*sqrt(17)))",
+        "exhibited_symmetry_subgroup_note": "PSL(2, 17) automorphism group of EQR_18 (order 2448)",
+        "exhibited_symmetry_subgroup_order": 2448
+      },
+      "description": "Reproduces Grassl's Huber-Wyderka N=18, 17 > 2q=10 entries via closed-form EQR_18 over GF(25)",
+      "e": 2,
+      "field_order": 25,
+      "id": "BASELINE_EQR18_F25_AME_18_5",
+      "k": 9,
+      "mod_poly": [
+        2,
+        4,
+        1
+      ],
+      "n": 18,
+      "p": 5,
+      "projected_n": 17,
+      "q": 5
+    },
+    {
+      "A": [
+        [
+          16,
+          29,
+          12,
+          21,
+          25,
+          21,
+          12,
+          29,
+          16
+        ],
+        [
+          6,
+          43,
+          5,
+          6,
+          44,
+          12,
+          1,
+          2,
+          13
+        ],
+        [
+          13,
+          46,
+          13,
+          11,
+          40,
+          10,
+          6,
+          38,
+          11
+        ],
+        [
+          11,
+          41,
+          12,
+          17,
+          28,
+          16,
+          6,
+          40,
+          10
+        ],
+        [
+          10,
+          33,
+          5,
+          15,
+          29,
+          16,
+          13,
+          35,
+          18
+        ],
+        [
+          18,
+          35,
+          13,
+          16,
+          29,
+          15,
+          5,
+          33,
+          10
+        ],
+        [
+          10,
+          40,
+          6,
+          16,
+          28,
+          17,
+          12,
+          41,
+          11
+        ],
+        [
+          11,
+          38,
+          6,
+          10,
+          40,
+          11,
+          13,
+          46,
+          13
+        ],
+        [
+          13,
+          2,
+          1,
+          12,
+          44,
+          6,
+          5,
+          43,
+          6
+        ]
+      ],
+      "certification": {
+        "c1": {
+          "e": 2,
+          "engine": "c1_phase2_direct_poly_topdown",
+          "field_order": 49,
+          "hermitian_self_dual": true,
+          "k": 9,
+          "minor_failures": 0,
+          "minors_checked": 48620,
+          "minors_expected": 48620,
+          "n": 18,
+          "p": 7,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "q": 7,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "c2": {
+          "e": 2,
+          "engine": "c2_phase2_logexp_subminors_bottomup",
+          "field_order": 49,
+          "k": 9,
+          "left_right_unitary": true,
+          "n": 18,
+          "p": 7,
+          "prim_generator": 7,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "projected_party0_self_orthogonal": true,
+          "q": 7,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 48619,
+          "subminors_expected": 48619
+        },
+        "matrix_sha256": "414b7edfa841926f2ce5405ccb323de2030ac523777c1dde28b8d1cf9c983ef1",
+        "python": {
+          "code_d_if_mds": 10,
+          "code_k": 9,
+          "code_n": 18,
+          "python_left_right_unitary": true,
+          "python_symplectic_commuting_2k_generators": true,
+          "symplectic_basis_omega": 7
+        }
+      },
+      "classification": "parameter_reproduction",
+      "construction_metadata": {
+        "anti_invariant_sqrt17": 20,
+        "construction": "Paley-bordered EQR_18 unnormalized projector E = H + sqrt(17)*I_18 (E^2 = 2*sqrt(17)*E; normalized projector is E/(2*sqrt(17)))",
+        "exhibited_symmetry_subgroup_note": "PSL(2, 17) automorphism group of EQR_18 (order 2448)",
+        "exhibited_symmetry_subgroup_order": 2448
+      },
+      "description": "Reproduces Grassl's Huber-Wyderka N=18, 17 > 2q=14 entries via closed-form EQR_18 over GF(49)",
+      "e": 2,
+      "field_order": 49,
+      "id": "BASELINE_EQR18_F49_AME_18_7",
+      "k": 9,
+      "mod_poly": [
+        3,
+        6,
+        1
+      ],
+      "n": 18,
+      "p": 7,
+      "projected_n": 17,
+      "q": 7
+    },
+    {
+      "A": [
+        [
+          70,
+          77,
+          24,
+          3,
+          114,
+          82,
+          58,
+          28,
+          47,
+          24
+        ],
+        [
+          114,
+          70,
+          77,
+          24,
+          3,
+          24,
+          82,
+          58,
+          28,
+          47
+        ],
+        [
+          3,
+          114,
+          70,
+          77,
+          24,
+          47,
+          24,
+          82,
+          58,
+          28
+        ],
+        [
+          24,
+          3,
+          114,
+          70,
+          77,
+          28,
+          47,
+          24,
+          82,
+          58
+        ],
+        [
+          77,
+          24,
+          3,
+          114,
+          70,
+          58,
+          28,
+          47,
+          24,
+          82
+        ],
+        [
+          82,
+          42,
+          79,
+          117,
+          51,
+          70,
+          63,
+          81,
+          67,
+          18
+        ],
+        [
+          51,
+          82,
+          42,
+          79,
+          117,
+          18,
+          70,
+          63,
+          81,
+          67
+        ],
+        [
+          117,
+          51,
+          82,
+          42,
+          79,
+          67,
+          18,
+          70,
+          63,
+          81
+        ],
+        [
+          79,
+          117,
+          51,
+          82,
+          42,
+          81,
+          67,
+          18,
+          70,
+          63
+        ],
+        [
+          42,
+          79,
+          117,
+          51,
+          82,
+          63,
+          81,
+          67,
+          18,
+          70
+        ]
+      ],
+      "certification": {
+        "c1": {
+          "e": 2,
+          "engine": "c1_phase2_direct_poly_topdown",
+          "field_order": 121,
+          "hermitian_self_dual": true,
+          "k": 10,
+          "minor_failures": 0,
+          "minors_checked": 184756,
+          "minors_expected": 184756,
+          "n": 20,
+          "p": 11,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 92378,
+          "projected_minors_expected": 92378,
+          "projected_n": 19,
+          "q": 11,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "c2": {
+          "e": 2,
+          "engine": "c2_phase2_logexp_subminors_bottomup",
+          "field_order": 121,
+          "k": 10,
+          "left_right_unitary": true,
+          "n": 20,
+          "p": 11,
+          "prim_generator": 11,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 92378,
+          "projected_minors_expected": 92378,
+          "projected_n": 19,
+          "projected_party0_self_orthogonal": true,
+          "q": 11,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 184755,
+          "subminors_expected": 184755
+        },
+        "matrix_sha256": "0f4627f744cbcff58216d99433691b559a047a38e5d0a9931f7eefdc8b368cc9",
+        "python": {
+          "code_d_if_mds": 11,
+          "code_k": 10,
+          "code_n": 20,
+          "python_left_right_unitary": true,
+          "python_symplectic_commuting_2k_generators": true,
+          "symplectic_basis_omega": 11
+        }
+      },
+      "classification": "parameter_reproduction",
+      "construction_metadata": {
+        "block_first_rows": {
+          "C1": [
+            70,
+            77,
+            24,
+            3,
+            114
+          ],
+          "C2": [
+            82,
+            58,
+            28,
+            47,
+            24
+          ],
+          "C3": [
+            82,
+            42,
+            79,
+            117,
+            51
+          ],
+          "C4": [
+            70,
+            63,
+            81,
+            67,
+            18
+          ]
+        },
+        "construction": "Bi-spectral 2xC_5 conjugate-block Hermitian unitary over GF(121)",
+        "exhibited_symmetry_subgroup_note": "Exhibited simultaneous C_5 block-circulant shift subgroup (order 5)",
+        "exhibited_symmetry_subgroup_order": 5
+      },
+      "description": "Reproduces AME(20, 11) and AME(19, 11) in odd characteristic p=11 via bi-spectral 2xC_5 unitary",
+      "e": 2,
+      "field_order": 121,
+      "id": "BASELINE_BISPEC_F121_AME_20_11",
+      "k": 10,
+      "mod_poly": [
+        2,
+        7,
+        1
+      ],
+      "n": 20,
+      "p": 11,
+      "projected_n": 19,
+      "q": 11
+    }
+  ],
+  "note": "All entries below are parameter_reproduction checks validating odd-characteristic field paths (p=5, 7, 11) and reproducing known N > 2q / N <= 2q entries; none are claimed as new open-cell resolutions.",
+  "schema_version": 1,
+  "strict_cflags": [
+    "-std=c11",
+    "-pedantic-errors",
+    "-O3",
+    "-Wall",
+    "-Wextra",
+    "-Werror",
+    "-DNDEBUG",
+    "-fsanitize=undefined",
+    "-fno-sanitize-recover=all",
+    "-pthread"
+  ]
+}
