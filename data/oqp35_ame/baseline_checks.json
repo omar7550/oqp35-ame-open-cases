@@ -1,0 +1,617 @@
+{
+  "baseline_count": 4,
+  "baselines": [
+    {
+      "A": [
+        [
+          2,
+          12,
+          12,
+          12,
+          12,
+          12,
+          12
+        ],
+        [
+          44,
+          14,
+          21,
+          42,
+          12,
+          30,
+          1
+        ],
+        [
+          44,
+          1,
+          14,
+          21,
+          42,
+          12,
+          30
+        ],
+        [
+          44,
+          30,
+          1,
+          14,
+          21,
+          42,
+          12
+        ],
+        [
+          44,
+          12,
+          30,
+          1,
+          14,
+          21,
+          42
+        ],
+        [
+          44,
+          42,
+          12,
+          30,
+          1,
+          14,
+          21
+        ],
+        [
+          44,
+          21,
+          42,
+          12,
+          30,
+          1,
+          14
+        ]
+      ],
+      "baseline_kind": "parameter_reproduction",
+      "certification": {
+        "engine_c1": {
+          "e": 2,
+          "engine": "c1_direct_poly_topdown",
+          "field_order": 49,
+          "hermitian_self_dual": true,
+          "k": 7,
+          "minor_failures": 0,
+          "minors_checked": 3432,
+          "minors_expected": 3432,
+          "mode": "mds",
+          "n": 14,
+          "p": 7,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 1716,
+          "projected_minors_expected": 1716,
+          "projected_n": 13,
+          "q": 7,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "engine_c2": {
+          "e": 2,
+          "engine": "c2_logexp_subminors_bottomup",
+          "field_order": 49,
+          "k": 7,
+          "left_right_unitary": true,
+          "mode": "mds",
+          "n": 14,
+          "p": 7,
+          "prim_generator": 7,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 1716,
+          "projected_minors_expected": 1716,
+          "projected_n": 13,
+          "projected_party0_self_orthogonal": true,
+          "q": 7,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 3431,
+          "subminors_expected": 3431
+        },
+        "matrix_sha256": "9f549bec14f95fc8ccb57b8b5fb353186ed3c4c16dd945f90dc3647957f3938d",
+        "python_verification": {
+          "expected_minors": 3432,
+          "field_order": 49,
+          "k": 7,
+          "n": 14,
+          "python_irreducible": true,
+          "python_unitary_exact": true,
+          "q": 7
+        }
+      },
+      "code_params": "[14, 7, 8]_49",
+      "e": 2,
+      "id": "baseline_MDS_14_7_8_q7",
+      "k": 7,
+      "mod_poly": [
+        5,
+        5,
+        1
+      ],
+      "p": 7,
+      "reference": "Parameter reproduction of arXiv:2609.11796v2 / Huber-Wyderka AME(14, 7) & AME(13, 7) (distinct displayed basis)"
+    },
+    {
+      "A": [
+        [
+          25,
+          62,
+          2,
+          40,
+          14,
+          61,
+          8
+        ],
+        [
+          8,
+          25,
+          62,
+          2,
+          40,
+          14,
+          61
+        ],
+        [
+          61,
+          8,
+          25,
+          62,
+          2,
+          40,
+          14
+        ],
+        [
+          14,
+          61,
+          8,
+          25,
+          62,
+          2,
+          40
+        ],
+        [
+          40,
+          14,
+          61,
+          8,
+          25,
+          62,
+          2
+        ],
+        [
+          2,
+          40,
+          14,
+          61,
+          8,
+          25,
+          62
+        ],
+        [
+          62,
+          2,
+          40,
+          14,
+          61,
+          8,
+          25
+        ]
+      ],
+      "baseline_kind": "parameter_reproduction",
+      "certification": {
+        "engine_c1": {
+          "e": 6,
+          "engine": "c1_direct_poly_topdown",
+          "field_order": 64,
+          "hermitian_self_dual": true,
+          "k": 7,
+          "minor_failures": 0,
+          "minors_checked": 3432,
+          "minors_expected": 3432,
+          "mode": "mds",
+          "n": 14,
+          "p": 2,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 1716,
+          "projected_minors_expected": 1716,
+          "projected_n": 13,
+          "q": 8,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "engine_c2": {
+          "e": 6,
+          "engine": "c2_logexp_subminors_bottomup",
+          "field_order": 64,
+          "k": 7,
+          "left_right_unitary": true,
+          "mode": "mds",
+          "n": 14,
+          "p": 2,
+          "prim_generator": 2,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 1716,
+          "projected_minors_expected": 1716,
+          "projected_n": 13,
+          "projected_party0_self_orthogonal": true,
+          "q": 8,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 3431,
+          "subminors_expected": 3431
+        },
+        "matrix_sha256": "635d5682847679c4df2e046705cd3773daebeb2b7220e5707578a74a5b861bde",
+        "python_verification": {
+          "expected_minors": 3432,
+          "field_order": 64,
+          "k": 7,
+          "n": 14,
+          "python_irreducible": true,
+          "python_unitary_exact": true,
+          "q": 8
+        }
+      },
+      "code_params": "[14, 7, 8]_64",
+      "e": 6,
+      "id": "baseline_MDS_14_7_8_q8",
+      "k": 7,
+      "mod_poly": [
+        1,
+        1,
+        0,
+        1,
+        1,
+        0,
+        1
+      ],
+      "p": 2,
+      "reference": "Parameter reproduction of Huber-Wyderka max_yes for D = 8: AME(14, 8) & AME(13, 8)"
+    },
+    {
+      "A": [
+        [
+          47,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5,
+          5
+        ],
+        [
+          29,
+          60,
+          50,
+          55,
+          69,
+          35,
+          75,
+          41,
+          46
+        ],
+        [
+          29,
+          46,
+          60,
+          50,
+          55,
+          69,
+          35,
+          75,
+          41
+        ],
+        [
+          29,
+          41,
+          46,
+          60,
+          50,
+          55,
+          69,
+          35,
+          75
+        ],
+        [
+          29,
+          75,
+          41,
+          46,
+          60,
+          50,
+          55,
+          69,
+          35
+        ],
+        [
+          29,
+          35,
+          75,
+          41,
+          46,
+          60,
+          50,
+          55,
+          69
+        ],
+        [
+          29,
+          69,
+          35,
+          75,
+          41,
+          46,
+          60,
+          50,
+          55
+        ],
+        [
+          29,
+          55,
+          69,
+          35,
+          75,
+          41,
+          46,
+          60,
+          50
+        ],
+        [
+          29,
+          50,
+          55,
+          69,
+          35,
+          75,
+          41,
+          46,
+          60
+        ]
+      ],
+      "baseline_kind": "parameter_reproduction",
+      "certification": {
+        "engine_c1": {
+          "e": 4,
+          "engine": "c1_direct_poly_topdown",
+          "field_order": 81,
+          "hermitian_self_dual": true,
+          "k": 9,
+          "minor_failures": 0,
+          "minors_checked": 48620,
+          "minors_expected": 48620,
+          "mode": "mds",
+          "n": 18,
+          "p": 3,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "q": 9,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "engine_c2": {
+          "e": 4,
+          "engine": "c2_logexp_subminors_bottomup",
+          "field_order": 81,
+          "k": 9,
+          "left_right_unitary": true,
+          "mode": "mds",
+          "n": 18,
+          "p": 3,
+          "prim_generator": 3,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "projected_party0_self_orthogonal": true,
+          "q": 9,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 48619,
+          "subminors_expected": 48619
+        },
+        "matrix_sha256": "d16c585e280b0dce7973facb5667a71d1b3f841a61effbf1f445dfaa586e3a99",
+        "python_verification": {
+          "expected_minors": 48620,
+          "field_order": 81,
+          "k": 9,
+          "n": 18,
+          "python_irreducible": true,
+          "python_unitary_exact": true,
+          "q": 9
+        }
+      },
+      "code_params": "[18, 9, 10]_81",
+      "e": 4,
+      "id": "baseline_MDS_18_9_10_q9",
+      "k": 9,
+      "mod_poly": [
+        2,
+        1,
+        0,
+        0,
+        1
+      ],
+      "p": 3,
+      "reference": "Parameter reproduction of arXiv:2609.11796v2: AME(18, 9) & AME(17, 9) (distinct displayed basis)"
+    },
+    {
+      "A": [
+        [
+          11,
+          81,
+          19,
+          25,
+          25,
+          68,
+          21,
+          68,
+          97
+        ],
+        [
+          19,
+          11,
+          81,
+          68,
+          25,
+          25,
+          97,
+          21,
+          68
+        ],
+        [
+          81,
+          19,
+          11,
+          25,
+          68,
+          25,
+          68,
+          97,
+          21
+        ],
+        [
+          21,
+          68,
+          97,
+          11,
+          81,
+          19,
+          25,
+          25,
+          68
+        ],
+        [
+          97,
+          21,
+          68,
+          19,
+          11,
+          81,
+          68,
+          25,
+          25
+        ],
+        [
+          68,
+          97,
+          21,
+          81,
+          19,
+          11,
+          25,
+          68,
+          25
+        ],
+        [
+          25,
+          25,
+          68,
+          21,
+          68,
+          97,
+          11,
+          81,
+          19
+        ],
+        [
+          68,
+          25,
+          25,
+          97,
+          21,
+          68,
+          19,
+          11,
+          81
+        ],
+        [
+          25,
+          68,
+          25,
+          68,
+          97,
+          21,
+          81,
+          19,
+          11
+        ]
+      ],
+      "baseline_kind": "parameter_reproduction",
+      "certification": {
+        "engine_c1": {
+          "e": 2,
+          "engine": "c1_direct_poly_topdown",
+          "field_order": 121,
+          "hermitian_self_dual": true,
+          "k": 9,
+          "minor_failures": 0,
+          "minors_checked": 48620,
+          "minors_expected": 48620,
+          "mode": "mds",
+          "n": 18,
+          "p": 11,
+          "projected_hermitian_self_orthogonal": true,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "q": 11,
+          "rabin_irreducible": true,
+          "status": "PASS"
+        },
+        "engine_c2": {
+          "e": 2,
+          "engine": "c2_logexp_subminors_bottomup",
+          "field_order": 121,
+          "k": 9,
+          "left_right_unitary": true,
+          "mode": "mds",
+          "n": 18,
+          "p": 11,
+          "prim_generator": 15,
+          "projected_minor_failures": 0,
+          "projected_minors_checked": 24310,
+          "projected_minors_expected": 24310,
+          "projected_n": 17,
+          "projected_party0_self_orthogonal": true,
+          "q": 11,
+          "status": "PASS",
+          "subminor_failures": 0,
+          "subminors_checked": 48619,
+          "subminors_expected": 48619
+        },
+        "matrix_sha256": "45c56c18ba96c53e1ea10fd9bc920a118af159f581594b6fbe3566e6e91be0b8",
+        "python_verification": {
+          "expected_minors": 48620,
+          "field_order": 121,
+          "k": 9,
+          "n": 18,
+          "python_irreducible": true,
+          "python_unitary_exact": true,
+          "q": 11
+        }
+      },
+      "code_params": "[18, 9, 10]_121",
+      "e": 2,
+      "id": "baseline_MDS_18_9_10_q11",
+      "k": 9,
+      "mod_poly": [
+        1,
+        0,
+        1
+      ],
+      "p": 11,
+      "reference": "Parameter reproduction of arXiv:2608.05781v2 (Bevins-Bidav): [18, 9, 10]_121 -> AME(18, 11) & AME(17, 11) (distinct displayed basis)"
+    }
+  ],
+  "prior_art_pin_sha256": "e49085559be6b1993821ab3e050319eb2f00c2868e6e5020733f5b280de59506",
+  "schema_version": 1
+}
