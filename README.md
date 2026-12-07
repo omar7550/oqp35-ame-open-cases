@@ -18,7 +18,7 @@ This repository provides self-contained, dual-engine exact-certified witnesses a
 - **Four published baseline parameter reproductions** (`[14, 7, 8]_{49}`, `[14, 7, 8]_{64}`, `[18, 9, 10]_{81}`, `[18, 9, 10]_{121}`) via independently constructed generator bases.
 - **Five zero-float exact rational (`fractions.Fraction`) primal-dual Rains quaternary Krawtchouk Shadow-LP certificates** (`N = 13, 15, 17, 19, 21`) with exact strong duality (`10240/11`, `29696/7`, `28672/5`, `28672`, `262144/7`) proving `r_max = 9, 12, 12, 14, 15`.
 
-See [docs/oqp35_ame_open_cases_note.md](docs/oqp35_ame_open_cases_note.md) for the complete mathematical note and exact generator specifications.
+See [docs/oqp35_ame_open_cases_note.pdf](docs/oqp35_ame_open_cases_note.pdf) for the complete mathematical note and exact generator specifications.
 
 ## Verification
 

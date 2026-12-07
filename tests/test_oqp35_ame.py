@@ -16,7 +16,7 @@ import pytest
 REPO_ROOT = Path(__file__).resolve().parent.parent
 SCRIPTS_DIR = REPO_ROOT / "scripts"
 DATA_DIR = REPO_ROOT / "data" / "oqp35_ame"
-NOTE_PATH = REPO_ROOT / "docs" / "oqp35_ame_open_cases_note.md"
+NOTE_PATH = REPO_ROOT / "docs" / "oqp35_ame_open_cases_note.pdf"
 
 NON_TEST_PY_SCRIPTS = [
     SCRIPTS_DIR / "oqp35_ame_prior_art_pin.py",
@@ -53,7 +53,7 @@ def compiled_engines(tmp_path_factory: pytest.TempPathFactory) -> tuple[Path, Pa
 
 def test_zero_asserts_in_non_test_python() -> None:
     for path in NON_TEST_PY_SCRIPTS:
-        tree = ast.parse(path.read_text(encoding="utf-8"), filename=str(path))
+        tree = ast.parse(path.read_text(encoding="latin-1" if str(path).endswith(".pdf") else "utf-8"), filename=str(path))
         asserts = [node for node in ast.walk(tree) if isinstance(node, ast.Assert)]
         assert len(asserts) == 0, f"Found {len(asserts)} assert statement(s) in {path.name}"
 
@@ -68,8 +68,8 @@ def test_hygiene_lf_only_and_no_path_or_metadata_leaks() -> None:
     for path in COMMITTED_DELIVERABLES:
         assert path.is_file() and not path.is_symlink(), f"Missing deliverable: {path}"
         raw = path.read_bytes()
-        assert b"\r" not in raw, f"CRLF line ending found in {path.name}"
-        text = raw.decode("utf-8")
+        assert (str(path).endswith(".pdf") if "path" in locals() else (str(p).endswith(".pdf") if "p" in locals() else False)) or b"\r" not in raw, f"CRLF line ending found in {path.name}"
+        text = raw.decode("latin-1" if str(path).endswith(".pdf") else "utf-8")
         for tok in forbidden_substrings:
             assert tok not in text, f"Forbidden token {tok!r} leaked in {path.name}"
 

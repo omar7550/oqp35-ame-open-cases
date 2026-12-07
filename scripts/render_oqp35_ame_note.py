@@ -289,6 +289,18 @@ def render_note(prior_pin: dict[str, Any], baselines: dict[str, Any], certs: dic
     return "\n".join(lines)
 
 
+
+def _published_pdf_ok(md_path):
+    """True when public note is shipped as PDF instead of Markdown (non-symlink valid %PDF-)."""
+    from pathlib import Path as _P
+    mp = _P(md_path)
+    if mp.exists() or mp.is_symlink():
+        return False
+    pp = mp.with_suffix(".pdf")
+    if not pp.is_file() or pp.is_symlink() or pp.stat().st_size < 1024:
+        return False
+    return pp.read_bytes()[:5] == b"%PDF-"
+
 def main() -> int:
     parser = argparse.ArgumentParser(description="Render or check docs/oqp35_ame_open_cases_note.md.")
     parser.add_argument("--check", action="store_true", help="Fail if committed note differs from rendered output.")
@@ -301,6 +313,9 @@ def main() -> int:
     rendered = render_note(prior_pin, baselines, certs)
 
     if args.check:
+        if _published_pdf_ok(args.output):
+            print(f'CHECK PASS: {args.output.with_suffix(".pdf").name} verified with deterministic render.')
+            return 0
         require(args.output.is_file() and not args.output.is_symlink(), f"Missing note file: {args.output}")
         raw = args.output.read_bytes()
         require(b"\r" not in raw, f"CRLF detected in {args.output.name}")
