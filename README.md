@@ -4,7 +4,17 @@ This repository provides self-contained, dual-engine exact-certified witnesses a
 
 ## Summary of Certified Results
 
-### 1. Phase 2 — Algebraic-Geometry Resolutions of `AME(22, 16)` Through `AME(28, 16)` (7 Open Cells)
+### 1. Phase 3 — Live Huber–Wyderka Table (`D = 5, 7, 8, 9, 11`, `n <= 26`) Structural Obstructions, Dual-C11/UBSan No-Go Certificates, & `AME(16, 8)` Near-MDS Witness
+
+Targeting 16 selected unresolved cells in `D in {5, 7, 8, 9, 11}, n <= 26` (`0` new zero-failure open-cell AME witnesses resolved; all 16 cells remain open), Phase 3 certifies:
+
+- **Best Known `AME(16, 8)` Near-MDS Witness in Pinned Sources:** Exact char-2 additive Cauchy factorization $A = V U^{-1} A_0 W$ over $\mathbb{F}_{64}$ achieving **`17 / 6,435` singular bipartitions (`99.736%` maximally mixed)** and **`18 / 8,884` singular square minors of size $\le 4$ (`f1=0, f2=0, f3=16, f4=2`, `99.797%`)**, strictly improving the best pinned `mizopl` result (`32 / 6,435` = `99.503%`).
+- **Four Exact Machine-Verified Structural Theorems:** (1) Genus-2 Hyperelliptic Saturation & odd-order `2H` (`|2H| = 13`) Phase-2 sufficient-criterion obstruction on `y^2 + x y = x^5 + 1` over $\mathbb{F}_8$; (2) Universal $4t$-Circulant Graph-State Parity Obstruction (`j' = 2i - 1 - j mod 2t`); (3) Normalized Nonzero-Border $\mathbb{Z}_2^3$-Circulant Sum Obstruction (`AME(18, 8)`); and (4) Closed-Form Char-2 Additive & Odd-Char Antipodal Circle Cauchy Factorizations plus Ball's $\ker H_{q-1, q-1}(\mathbb{P}^1(\mathbb{F}_{q^2}))$ uniqueness.
+- **Eight Dual-C11/UBSan Live-Replayed Exhaustive No-Go Certificates:** `Q_8`, `D_4`, `Z_2^3` group-circulant unitaries for `AME(16, 5)` and `AME(16, 7)`, nilpotent bordered 7-circulant unitaries for `AME(16, 7)`, and `262,144 = 8^6` normalized nonzero-border $\mathbb{Z}_2^3$-circulant equality-pattern tuples for `AME(18, 8)` (`0` hits across all 8 families), plus `3/3` baseline parameter reproductions.
+
+See [docs/oqp35_ame_phase3_note.pdf](docs/oqp35_ame_phase3_note.pdf) for the complete Phase 3 mathematical report and dual-engine specifications.
+
+### 2. Phase 2 — Algebraic-Geometry Resolutions of `AME(22, 16)` Through `AME(28, 16)` (7 Open Cells)
 
 Combining a maximal elliptic-curve ($g = 1$, $N_1(16) = 25$) Hermitian self-dual MDS construction with a genus-2 hyperelliptic Frobenius-anti-invariant defect identity $\#(H \setminus \mathrm{bad}) = ((2q + 1 - N_1)^2 + w - 1)/2$ (crossing the elliptic Hasse–Weil ceiling $N_1(16) = 25$), four parent Hermitian self-dual MDS codes $[2k, k, k+1]_{256}$ ($k = 11, 12, 13, 14$) and their party-0 projections resolve **7 even-characteristic cells unresolved across all pinned sources**:
 
@@ -19,7 +29,7 @@ Three odd-characteristic `parameter_reproduction` baselines (`[18, 9, 10]_25`, `
 
 See [docs/oqp35_ame_phase2_note.pdf](docs/oqp35_ame_phase2_note.pdf) for the complete Phase 2 mathematical note, proofs of Theorems 1–2, and exact algebraic-geometry specifications.
 
-### 2. Phase 1 — Pure Stabilizer `AME(21, 16)`, Coupled `AME(N, 2q)` Threshold Reductions, & Exact Shadow-LP Bounds
+### 3. Phase 1 — Pure Stabilizer `AME(21, 16)`, Coupled `AME(N, 2q)` Threshold Reductions, & Exact Shadow-LP Bounds
 
 | Target / Family | Priority Scope | Parameters | Dual-Engine Exact Verification |
 | --- | --- | --- | --- |
@@ -34,7 +44,7 @@ See [docs/oqp35_ame_open_cases_note.pdf](docs/oqp35_ame_open_cases_note.pdf) for
 
 ## Verification
 
-Every Phase 1 and Phase 2 witness is verified from scratch by pure Python and two algorithmically independent strict ISO C11 + UBSan engines (`oqp35_ame_verify_{c1,c2}.c` and `oqp35_ame_phase2_verify_{c1,c2}.c`), with strict portfolio completeness and tamper-resistance tests.
+Every Phase 1, Phase 2, and Phase 3 witness/certificate is verified from scratch by pure Python and dual strict ISO C11 + UBSan engines (`oqp35_ame_verify_{c1,c2}.c`, `oqp35_ame_phase2_verify_{c1,c2}.c`, and `oqp35_ame_phase3_verify_{c1,c2}.c`), with strict portfolio completeness and tamper-resistance tests.
 
 Requirements: `gcc` (with `libubsan` / `-fsanitize=undefined`), `uv`, and Python 3.12.
 
@@ -46,6 +56,7 @@ Requirements: `gcc` (with `libubsan` / `-fsanitize=undefined`), `uv`, and Python
 1. `sha256sum -c CHECKSUMS`
 2. Phase 1 full dual-engine replay, deterministic note check, and pytest suite (`tests/test_oqp35_ame.py`)
 3. Phase 2 full AG provenance + dual-engine replay (`--threads 8`), deterministic note check, and pytest suite (`tests/test_oqp35_ame_phase2.py`)
+4. Phase 3 full dual-engine replay (`--threads 8`), deterministic note check, and pytest suite (`tests/test_oqp35_ame_phase3.py`)
 
 ## License
 

@@ -1,0 +1,558 @@
+{
+  "schema_version": "oqp35_ame_phase3_certificates_v1",
+  "prior_art_pin_sha256": "9ee892d48fa02529006adc989e557cdd903a0efde240080aa8753e28c14ea0f7",
+  "c1_source_sha256": "54bf521e3620c66d4738712acae19d5868af38ff3ed3c0bb12fbdb6adfdde137",
+  "c2_source_sha256": "21be6adfcf3e1b97e171ac129be97a0cae64e49a669e6abbe7679e5b52790534",
+  "positive_open_cells_resolved": 0,
+  "target_open_cells_count": 16,
+  "target_open_cells": [
+    "AME(16, 5)",
+    "AME(16, 7)",
+    "AME(19, 7)",
+    "AME(20, 7)",
+    "AME(16, 8)",
+    "AME(18, 8)",
+    "AME(19, 8)",
+    "AME(20, 8)",
+    "AME(19, 9)",
+    "AME(20, 9)",
+    "AME(21, 9)",
+    "AME(22, 9)",
+    "AME(23, 11)",
+    "AME(24, 11)",
+    "AME(25, 11)",
+    "AME(26, 11)"
+  ],
+  "ame_16_8_near_mds_record": {
+    "id": "AME_16_8_additive_cauchy_near_mds_record",
+    "target_cell": "AME(16, 8)",
+    "status_honesty": "NEAR_MDS_RECORD_NOT_ZERO_FAILURE_AME",
+    "p": 2,
+    "e": 6,
+    "mod_poly": [
+      1,
+      1,
+      0,
+      0,
+      0,
+      0,
+      1
+    ],
+    "k": 8,
+    "provenance": {
+      "construction": "Char-2 Additive Cauchy Factorization A = V * U^{-1} * A_0 * W",
+      "A0_A0dag_equals_P1_verified": true,
+      "B0_unitary_verified": true,
+      "theta": 34,
+      "theta_bar": 35,
+      "F8_coset_order": [
+        0,
+        1,
+        14,
+        15,
+        22,
+        23,
+        24,
+        25
+      ],
+      "V_block_indices": [
+        358,
+        274,
+        488,
+        320
+      ],
+      "W_block_indices": [
+        0,
+        278,
+        43,
+        133
+      ]
+    },
+    "A": [
+      [
+        26,
+        9,
+        51,
+        58,
+        16,
+        24,
+        43,
+        37
+      ],
+      [
+        50,
+        31,
+        59,
+        43,
+        51,
+        42,
+        38,
+        43
+      ],
+      [
+        45,
+        1,
+        41,
+        52,
+        3,
+        50,
+        33,
+        21
+      ],
+      [
+        26,
+        41,
+        56,
+        4,
+        15,
+        10,
+        8,
+        60
+      ],
+      [
+        54,
+        4,
+        45,
+        27,
+        51,
+        62,
+        1,
+        51
+      ],
+      [
+        43,
+        9,
+        25,
+        51,
+        56,
+        4,
+        4,
+        20
+      ],
+      [
+        14,
+        57,
+        26,
+        62,
+        3,
+        39,
+        50,
+        31
+      ],
+      [
+        16,
+        46,
+        2,
+        1,
+        32,
+        46,
+        20,
+        57
+      ]
+    ],
+    "matrix_sha256": "e4e3846940e7026c0d67199552c8c336e7ad1fc386bf51edce568de155d78b9a",
+    "singular_bipartitions_out_of_6435": 17,
+    "total_bipartitions": 6435,
+    "singular_parent_minors_out_of_12870": 34,
+    "total_parent_minors": 12870,
+    "singular_small_minors_le_4_out_of_8884": 18,
+    "total_small_minors_le_4": 8884,
+    "prior_pinned_mizopl_singular_bipartitions": 32,
+    "python_check": {
+      "python_left_right_unitary": true,
+      "python_symplectic_commuting_2k_generators": true,
+      "symplectic_basis_omega": 2,
+      "code_n": 16,
+      "code_k": 8
+    },
+    "c1_check": {
+      "engine": "c1_phase3_direct_poly_topdown",
+      "mode": "mds",
+      "status": "PASS",
+      "p": 2,
+      "e": 6,
+      "field_order": 64,
+      "q": 8,
+      "k": 8,
+      "n": 16,
+      "rabin_irreducible": true,
+      "hermitian_self_dual": true,
+      "minors_checked": 12870,
+      "minors_expected": 12870,
+      "minor_failures": 34,
+      "subminors_checked": 6435,
+      "subminors_expected": 6435,
+      "subminor_failures": 17,
+      "projected_n": 15,
+      "projected_hermitian_self_orthogonal": true,
+      "projected_minors_checked": 6435,
+      "projected_minors_expected": 6435,
+      "projected_minor_failures": 17,
+      "f1": 0,
+      "f2": 0,
+      "f3": 16,
+      "f4": 2
+    },
+    "c2_check": {
+      "engine": "c2_phase3_logexp_subminors_bottomup",
+      "mode": "mds",
+      "status": "PASS",
+      "p": 2,
+      "e": 6,
+      "field_order": 64,
+      "q": 8,
+      "prim_gen": 2,
+      "k": 8,
+      "n": 16,
+      "left_right_unitary": true,
+      "minors_checked": 12870,
+      "minors_expected": 12870,
+      "minor_failures": 34,
+      "subminors_checked": 6435,
+      "subminors_expected": 6435,
+      "subminor_failures": 17,
+      "projected_n": 15,
+      "projected_minors_checked": 6435,
+      "projected_minors_expected": 6435,
+      "projected_minor_failures": 17,
+      "f1": 0,
+      "f2": 0,
+      "f3": 16,
+      "f4": 2
+    }
+  },
+  "algebraic_theorems": {
+    "theorem1_genus2_saturation": {
+      "theorem": "Theorem 1: Genus-2 Hyperelliptic Saturation & 2H Sufficient-Criterion Obstruction",
+      "curve": "C: y^2 + x*y = x^5 + 1 over F_8 (smooth genus 2)",
+      "q": 8,
+      "N1_F8": 16,
+      "N2_F64": 64,
+      "rational_weierstrass_count_w": 2,
+      "affine_weierstrass_points": [
+        [
+          0,
+          1
+        ]
+      ],
+      "weil_s1": -7,
+      "weil_s2": 24,
+      "J_C_F8_order": 152,
+      "J_C_F64_order": 3952,
+      "H_ker_1_plus_phi_order": 26,
+      "img_1_minus_phi_order": 26,
+      "bad_classes_in_H": 25,
+      "remaining_classes_in_H": 1,
+      "binom_w_2_identity": 1,
+      "two_H_order": 13,
+      "T_in_2H": false,
+      "phase2_2H_criterion_obstructed": true,
+      "verified": true
+    },
+    "theorem2_4t_circulant_parity": {
+      "theorem": "Theorem 2: Universal 4t-Circulant Graph-State Parity Obstruction",
+      "lengths_verified": [
+        16,
+        20,
+        24
+      ],
+      "fields_verified": [
+        5,
+        7,
+        8,
+        9,
+        11
+      ],
+      "cases_verified": 15,
+      "verified": true
+    },
+    "theorem4b_odd_antipodal_cauchy": {
+      "theorem": "Theorem 4(b): Odd-Char Antipodal Circle Cauchy Identity A A^dag = c * P_{-1}",
+      "verified_fields": [
+        {
+          "q": 5,
+          "n": 12,
+          "alpha": 2,
+          "antipodal_scalar_c": 4
+        },
+        {
+          "q": 7,
+          "n": 16,
+          "alpha": 10,
+          "antipodal_scalar_c": 2
+        },
+        {
+          "q": 9,
+          "n": 20,
+          "alpha": 5,
+          "antipodal_scalar_c": 1
+        },
+        {
+          "q": 11,
+          "n": 24,
+          "alpha": 12,
+          "antipodal_scalar_c": 3
+        }
+      ],
+      "verified": true
+    },
+    "theorem4c_ball_grs_uniqueness": {
+      "theorem": "Theorem 4(c): Uniqueness of ker H_{q-1,q-1}(P^1(F_{q^2})) (no GRS HSO at k>=q, n<q^2+1)",
+      "verified_fields": [
+        {
+          "q": 5,
+          "p1_size": 26,
+          "kernel_dim": 1,
+          "unique_vector_weight": 26
+        },
+        {
+          "q": 7,
+          "p1_size": 50,
+          "kernel_dim": 1,
+          "unique_vector_weight": 50
+        },
+        {
+          "q": 8,
+          "p1_size": 65,
+          "kernel_dim": 1,
+          "unique_vector_weight": 65
+        }
+      ],
+      "verified": true
+    }
+  },
+  "dual_c1_c2_exhaustive_nogo_certificates": [
+    {
+      "family": "q8_p5",
+      "cell": "AME(16, 5)",
+      "group_or_class": "Q_8 group-circulant unitaries over F_25 (mod global U_6)",
+      "tested": 155520,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "q8_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 155520,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "q8_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 155520,
+        "hits": 0
+      }
+    },
+    {
+      "family": "d4_p5",
+      "cell": "AME(16, 5)",
+      "group_or_class": "D_4 group-circulant unitaries over F_25 (mod global U_6)",
+      "tested": 155520,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "d4_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 155520,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "d4_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 155520,
+        "hits": 0
+      }
+    },
+    {
+      "family": "z2cube_p5",
+      "cell": "AME(16, 5)",
+      "group_or_class": "Z_2^3 group-circulant unitaries over F_25 (mod global U_6)",
+      "tested": 279936,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "z2cube_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 279936,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "z2cube_p5",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 279936,
+        "hits": 0
+      }
+    },
+    {
+      "family": "q8_p7",
+      "cell": "AME(16, 7)",
+      "group_or_class": "Q_8 group-circulant unitaries over F_49 (mod global U_8)",
+      "tested": 1376256,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "q8_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 1376256,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "q8_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 1376256,
+        "hits": 0
+      }
+    },
+    {
+      "family": "d4_p7",
+      "cell": "AME(16, 7)",
+      "group_or_class": "D_4 group-circulant unitaries over F_49 (mod global U_8)",
+      "tested": 1376256,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "d4_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 1376256,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "d4_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 1376256,
+        "hits": 0
+      }
+    },
+    {
+      "family": "z2cube_p7",
+      "cell": "AME(16, 7)",
+      "group_or_class": "Z_2^3 group-circulant unitaries over F_49 (mod global U_8)",
+      "tested": 2097152,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "z2cube_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 2097152,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "z2cube_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 2097152,
+        "hits": 0
+      }
+    },
+    {
+      "family": "bord7_p7",
+      "cell": "AME(16, 7)",
+      "group_or_class": "Nilpotent bordered 7-circulant unitaries over F_49 (C(T)C^dag(T) = -1 - norm(c) T^6)",
+      "tested": 705894,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "bord7_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 705894,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "bord7_p7",
+        "status": "PASS",
+        "sanity_check_kind": "unitary_gram_check",
+        "sanity_ok": true,
+        "sanity_unitary": true,
+        "tested": 705894,
+        "hits": 0
+      }
+    },
+    {
+      "family": "bord_z2cube_q8",
+      "cell": "AME(18, 8)",
+      "group_or_class": "Normalized nonzero-border Z_2^3-circulant equality patterns over F_64 (d_0 = 1, fixed non-subfield d_7, all 8^6 lower F_8^6 tuples; Theorem 3)",
+      "tested": 262144,
+      "hits": 0,
+      "c1_check": {
+        "engine": "c1_phase3_direct_poly_topdown",
+        "mode": "exhaust",
+        "family": "bord_z2cube_q8",
+        "status": "PASS",
+        "sanity_check_kind": "normalized_f8_coset_equality_pattern",
+        "sanity_ok": true,
+        "sanity_unitary": null,
+        "tested": 262144,
+        "hits": 0
+      },
+      "c2_check": {
+        "engine": "c2_phase3_logexp_subminors_bottomup",
+        "mode": "exhaust",
+        "family": "bord_z2cube_q8",
+        "status": "PASS",
+        "sanity_check_kind": "normalized_f8_coset_equality_pattern",
+        "sanity_ok": true,
+        "sanity_unitary": null,
+        "tested": 262144,
+        "hits": 0
+      }
+    }
+  ]
+}
